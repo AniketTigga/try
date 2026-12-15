@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    padding: 20px;
+}
+.sociallogo svg{
+    height: 20px;
+    width: 20px;
+    color: brown;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    transition: all .3s ease;
+}
+nav ul li a::after{
+    content:" ";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: black;
+    transition: width .3s ease;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.card{
+    margin: 20px 40px;
+    background-color: lightgrey;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+ .info-about {
+    max-width: 600px;
+
+}
+
+.info-about h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+.info-about p {
+
+}
+.btn{
+    display: flex;
+    width: 450px;
+    height: 40px;
+    border-radius: 18px;
+    background-color: white;
+    overflow: hidden;
+}
+.btn input {
+    flex: 1;
+    border: none;
+   border-top-left-radius:18px ;
+   border-bottom-left-radius: 18px;
+    padding: 0 25px;
+    min-width: 0;
+}
+.btn button{
+    width: 180px;
+    border: none;
+    background-color:  #7900c9;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+img {
+    border-radius: 30px;
+    width: 800px;
+    height: 800px;
+    
+}
+
+
+
+
